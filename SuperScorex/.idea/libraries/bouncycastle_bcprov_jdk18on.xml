@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="bouncycastle.bcprov.jdk18on" type="repository">
+    <properties include-transitive-deps="false" maven-id="org.bouncycastle:bcprov-jdk18on:1.79" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
